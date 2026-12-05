@@ -1,0 +1,6 @@
+Model,CV laporan UTS,CV reproduksi,std,Uji laporan UTS,Uji reproduksi
+KNN (k = 9),0.7383,0.7383,0.0141,0.722,0.722
+KNN (k = 5),0.7237,0.7237,0.0125,0.7106,0.7106
+LDA,0.7009,0.7009,0.0104,0.6969,0.6969
+Bagging (KNN k = 5),0.7291,0.7291,0.0177,0.7132,0.7132
+Voting soft (KNN k = 5 + LDA),0.7316,0.7316,0.0138,0.7269,0.7269

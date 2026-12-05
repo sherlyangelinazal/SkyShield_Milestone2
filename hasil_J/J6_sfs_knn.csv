@@ -1,0 +1,13 @@
+jumlah_fitur,fitur_ditambahkan,macro_f1,std
+1,amplitude_std,0.6632,0.0137
+2,velocity_mean,0.7825,0.016
+3,velocity_std,0.7865,0.016
+4,amp_slope,0.7887,0.0131
+5,amp_absdiff_mean,0.7913,0.0113
+6,band_low,0.7876,0.0141
+7,energy_std,0.7885,0.0102
+8,amplitude_range,0.7874,0.0198
+9,amplitude_max,0.7882,0.0175
+10,energy_range,0.7853,0.0141
+11,velocity_min,0.7852,0.0127
+12,energy_skew,0.7835,0.0076

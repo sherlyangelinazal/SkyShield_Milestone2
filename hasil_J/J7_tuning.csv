@@ -1,0 +1,16 @@
+Model,Set fitur,Kombinasi,Parameter terbaik,Macro F1 5-fold (terpilih),std,Macro F1 5-fold (maks grid)
+KNN,FS-18,84,"{'metric': 'manhattan', 'n_neighbors': 9, 'weights': 'uniform'}",0.744,0.0142,0.7563
+KNN,FS-33,84,"{'metric': 'manhattan', 'n_neighbors': 11, 'weights': 'uniform'}",0.7357,0.0104,0.7483
+KNN,FS-SEL,84,"{'metric': 'euclidean', 'n_neighbors': 9, 'weights': 'uniform'}",0.7825,0.016,0.7926
+LDA,FS-18,7,{'shrinkage': 'auto'},0.71,0.0084,0.71
+LDA,FS-33,7,{'shrinkage': 'auto'},0.7269,0.0106,0.7269
+LDA,FS-SEL,7,{'shrinkage': 'auto'},0.1981,0.0108,0.1981
+SVM (RBF),FS-18,20,"{'C': 1000, 'gamma': 0.01}",0.7764,0.012,0.7764
+SVM (RBF),FS-33,20,"{'C': 100, 'gamma': 0.01}",0.7683,0.0157,0.7683
+SVM (RBF),FS-SEL,20,"{'C': 10, 'gamma': 'scale'}",0.7905,0.0156,0.7905
+Random Forest,FS-18,12,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}",0.7939,0.0126,0.7939
+Random Forest,FS-33,12,"{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}",0.7933,0.0176,0.7933
+Random Forest,FS-SEL,12,"{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 10}",0.7925,0.0162,0.7925
+Logistic Regression,FS-18,10,"{'C': 1, 'l1_ratio': 0.0}",0.729,0.0097,0.729
+Logistic Regression,FS-33,10,"{'C': 1, 'l1_ratio': 0.0}",0.7391,0.0078,0.7391
+Logistic Regression,FS-SEL,10,"{'C': 10, 'l1_ratio': 0.0}",0.1998,0.0117,0.1998

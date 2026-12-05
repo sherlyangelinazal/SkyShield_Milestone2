@@ -1,0 +1,1511 @@
+{
+ "versi_sklearn": "1.9.1",
+ "q66": 0.007614,
+ "label_berubah_S2": 505,
+ "batas_atas_akurasi_latih": 0.818304,
+ "batas_atas_akurasi_uji": 0.825,
+ "macro_f1_prediktor_ideal_latih": 0.795426,
+ "macro_f1_prediktor_ideal_uji": 0.802566,
+ "J1_reproduksi": [
+  {
+   "Model": "KNN (k = 9)",
+   "CV laporan UTS": 0.7383,
+   "CV reproduksi": 0.7383,
+   "std": 0.0141,
+   "Uji laporan UTS": 0.722,
+   "Uji reproduksi": 0.722
+  },
+  {
+   "Model": "KNN (k = 5)",
+   "CV laporan UTS": 0.7237,
+   "CV reproduksi": 0.7237,
+   "std": 0.0125,
+   "Uji laporan UTS": 0.7106,
+   "Uji reproduksi": 0.7106
+  },
+  {
+   "Model": "LDA",
+   "CV laporan UTS": 0.7009,
+   "CV reproduksi": 0.7009,
+   "std": 0.0104,
+   "Uji laporan UTS": 0.6969,
+   "Uji reproduksi": 0.6969
+  },
+  {
+   "Model": "Bagging (KNN k = 5)",
+   "CV laporan UTS": 0.7291,
+   "CV reproduksi": 0.7291,
+   "std": 0.0177,
+   "Uji laporan UTS": 0.7132,
+   "Uji reproduksi": 0.7132
+  },
+  {
+   "Model": "Voting soft (KNN k = 5 + LDA)",
+   "CV laporan UTS": 0.7316,
+   "CV reproduksi": 0.7316,
+   "std": 0.0138,
+   "Uji laporan UTS": 0.7269,
+   "Uji reproduksi": 0.7269
+  }
+ ],
+ "J2_ensemble_k9": [
+  {
+   "Model": "Bagging (KNN k = 9)",
+   "Macro F1 CV": 0.7379,
+   "std": 0.0135,
+   "Selisih vs KNN k=9": -0.0004,
+   "> 1 std KNN k=9": false
+  },
+  {
+   "Model": "Voting soft (KNN k = 9 + LDA)",
+   "Macro F1 CV": 0.738,
+   "std": 0.0112,
+   "Selisih vs KNN k=9": -0.0003,
+   "> 1 std KNN k=9": false
+  }
+ ],
+ "q66_latih_S1": 0.007594,
+ "q66_latih_S2": 0.007589,
+ "label_aturan_berubah_ambang_latih": 6,
+ "pasangan_r09_18_latih": 20,
+ "n_latih": 2240,
+ "n_uji": 560,
+ "rasio_kelas_latih": 1.428346,
+ "J4_mi": [
+  {
+   "fitur": "amplitude_std",
+   "MI_marginal": 0.4365,
+   "MI_kondisional_DA": 0.1426,
+   "peringkat_marginal": 1,
+   "peringkat_kondisional": 5
+  },
+  {
+   "fitur": "energy_mean",
+   "MI_marginal": 0.409,
+   "MI_kondisional_DA": 0.1285,
+   "peringkat_marginal": 2,
+   "peringkat_kondisional": 8
+  },
+  {
+   "fitur": "energy_std",
+   "MI_marginal": 0.3865,
+   "MI_kondisional_DA": 0.1092,
+   "peringkat_marginal": 3,
+   "peringkat_kondisional": 15
+  },
+  {
+   "fitur": "amplitude_range",
+   "MI_marginal": 0.3851,
+   "MI_kondisional_DA": 0.1487,
+   "peringkat_marginal": 4,
+   "peringkat_kondisional": 4
+  },
+  {
+   "fitur": "energy_range",
+   "MI_marginal": 0.3417,
+   "MI_kondisional_DA": 0.1253,
+   "peringkat_marginal": 5,
+   "peringkat_kondisional": 10
+  },
+  {
+   "fitur": "energy_max",
+   "MI_marginal": 0.34,
+   "MI_kondisional_DA": 0.1231,
+   "peringkat_marginal": 6,
+   "peringkat_kondisional": 11
+  },
+  {
+   "fitur": "amplitude_max",
+   "MI_marginal": 0.324,
+   "MI_kondisional_DA": 0.1338,
+   "peringkat_marginal": 7,
+   "peringkat_kondisional": 7
+  },
+  {
+   "fitur": "velocity_std",
+   "MI_marginal": 0.3107,
+   "MI_kondisional_DA": 0.1268,
+   "peringkat_marginal": 8,
+   "peringkat_kondisional": 9
+  },
+  {
+   "fitur": "amplitude_min",
+   "MI_marginal": 0.3102,
+   "MI_kondisional_DA": 0.1219,
+   "peringkat_marginal": 9,
+   "peringkat_kondisional": 12
+  },
+  {
+   "fitur": "energy_skew",
+   "MI_marginal": 0.2052,
+   "MI_kondisional_DA": 0.1149,
+   "peringkat_marginal": 10,
+   "peringkat_kondisional": 13
+  },
+  {
+   "fitur": "velocity_range",
+   "MI_marginal": 0.1566,
+   "MI_kondisional_DA": 0.1425,
+   "peringkat_marginal": 11,
+   "peringkat_kondisional": 6
+  },
+  {
+   "fitur": "velocity_max",
+   "MI_marginal": 0.1384,
+   "MI_kondisional_DA": 0.1813,
+   "peringkat_marginal": 12,
+   "peringkat_kondisional": 2
+  },
+  {
+   "fitur": "velocity_min",
+   "MI_marginal": 0.1381,
+   "MI_kondisional_DA": 0.177,
+   "peringkat_marginal": 13,
+   "peringkat_kondisional": 3
+  },
+  {
+   "fitur": "velocity_mean",
+   "MI_marginal": 0.1273,
+   "MI_kondisional_DA": 0.4721,
+   "peringkat_marginal": 14,
+   "peringkat_kondisional": 1
+  },
+  {
+   "fitur": "amplitude_mean",
+   "MI_marginal": 0.1248,
+   "MI_kondisional_DA": 0.1087,
+   "peringkat_marginal": 15,
+   "peringkat_kondisional": 16
+  },
+  {
+   "fitur": "amplitude_skew",
+   "MI_marginal": 0.0354,
+   "MI_kondisional_DA": 0.0037,
+   "peringkat_marginal": 16,
+   "peringkat_kondisional": 18
+  },
+  {
+   "fitur": "velocity_skew",
+   "MI_marginal": 0.0299,
+   "MI_kondisional_DA": 0.1131,
+   "peringkat_marginal": 17,
+   "peringkat_kondisional": 14
+  },
+  {
+   "fitur": "energy_min",
+   "MI_marginal": 0.0237,
+   "MI_kondisional_DA": 0.0376,
+   "peringkat_marginal": 18,
+   "peringkat_kondisional": 17
+  }
+ ],
+ "tetangga18_sama_objek": 1.0,
+ "tetangga18_sama_sisi": 0.829397,
+ "tetangga_sama_sisi_acak": 0.534057,
+ "ARI_km4_jenis_objek": 0.996408,
+ "ARI_km4_S2": 0.31384,
+ "ARI_km3_S2": 0.296748,
+ "ARI_km3_S1": 0.496631,
+ "J5_skor_rekayasa": [
+  {
+   "fitur": "amp_acf1",
+   "F_jenis_objek": 6528.8746,
+   "MI_marginal": 0.3486,
+   "MI_kondisional_DA": 0.2823
+  },
+  {
+   "fitur": "spec_flatness",
+   "F_jenis_objek": 13995.9108,
+   "MI_marginal": 0.2815,
+   "MI_kondisional_DA": 0.2676
+  },
+  {
+   "fitur": "amp_zcr",
+   "F_jenis_objek": 7045.0878,
+   "MI_marginal": 0.2786,
+   "MI_kondisional_DA": 0.1497
+  },
+  {
+   "fitur": "spec_entropy",
+   "F_jenis_objek": 11809.5935,
+   "MI_marginal": 0.2596,
+   "MI_kondisional_DA": 0.2117
+  },
+  {
+   "fitur": "band_high",
+   "F_jenis_objek": 432.7965,
+   "MI_marginal": 0.2544,
+   "MI_kondisional_DA": 0.1807
+  },
+  {
+   "fitur": "amp_acf_peak_lag",
+   "F_jenis_objek": 478.6473,
+   "MI_marginal": 0.2189,
+   "MI_kondisional_DA": 0.1267
+  },
+  {
+   "fitur": "band_mid",
+   "F_jenis_objek": 503.8841,
+   "MI_marginal": 0.204,
+   "MI_kondisional_DA": 0.1965
+  },
+  {
+   "fitur": "band_low",
+   "F_jenis_objek": 4843.1491,
+   "MI_marginal": 0.2002,
+   "MI_kondisional_DA": 0.1231
+  },
+  {
+   "fitur": "amp_kurt",
+   "F_jenis_objek": 3234.4093,
+   "MI_marginal": 0.1989,
+   "MI_kondisional_DA": 0.1158
+  },
+  {
+   "fitur": "spec_centroid",
+   "F_jenis_objek": 3807.0696,
+   "MI_marginal": 0.1889,
+   "MI_kondisional_DA": 0.2247
+  },
+  {
+   "fitur": "amp_absdiff_mean",
+   "F_jenis_objek": 11944.5995,
+   "MI_marginal": 0.1809,
+   "MI_kondisional_DA": 0.1395
+  },
+  {
+   "fitur": "spec_dom_freq",
+   "F_jenis_objek": 618.5596,
+   "MI_marginal": 0.171,
+   "MI_kondisional_DA": 0.0691
+  },
+  {
+   "fitur": "spec_peak_ratio",
+   "F_jenis_objek": 6162.8182,
+   "MI_marginal": 0.1518,
+   "MI_kondisional_DA": 0.2128
+  },
+  {
+   "fitur": "spec_bandwidth",
+   "F_jenis_objek": 22473.74,
+   "MI_marginal": 0.1266,
+   "MI_kondisional_DA": 0.2122
+  },
+  {
+   "fitur": "amp_slope",
+   "F_jenis_objek": 4158.1189,
+   "MI_marginal": 0.1247,
+   "MI_kondisional_DA": 0.1318
+  }
+ ],
+ "J5_rerata_per_objek": [
+  {
+   "fitur": "amp_slope",
+   "Bird": -0.002,
+   "Drone": -0.001,
+   "Aircraft": 0.007,
+   "Stealth UAV": -0.0
+  },
+  {
+   "fitur": "amp_kurt",
+   "Bird": -0.53,
+   "Drone": -1.325,
+   "Aircraft": -1.079,
+   "Stealth UAV": -0.05
+  },
+  {
+   "fitur": "amp_zcr",
+   "Bird": 0.266,
+   "Drone": 0.371,
+   "Aircraft": 0.08,
+   "Stealth UAV": 0.479
+  },
+  {
+   "fitur": "amp_absdiff_mean",
+   "Bird": 0.695,
+   "Drone": 0.703,
+   "Aircraft": 0.057,
+   "Stealth UAV": 0.569
+  },
+  {
+   "fitur": "amp_acf1",
+   "Bird": 0.547,
+   "Drone": 0.395,
+   "Aircraft": 0.915,
+   "Stealth UAV": 0.056
+  },
+  {
+   "fitur": "amp_acf_peak_lag",
+   "Bird": 14.701,
+   "Drone": 5.61,
+   "Aircraft": 2.509,
+   "Stealth UAV": 4.29
+  },
+  {
+   "fitur": "spec_dom_freq",
+   "Bird": 0.04,
+   "Drone": 0.185,
+   "Aircraft": 0.276,
+   "Stealth UAV": 0.187
+  },
+  {
+   "fitur": "spec_centroid",
+   "Bird": 0.134,
+   "Drone": 0.182,
+   "Aircraft": 0.258,
+   "Stealth UAV": 0.244
+  },
+  {
+   "fitur": "spec_bandwidth",
+   "Bird": 0.142,
+   "Drone": 0.039,
+   "Aircraft": 0.141,
+   "Stealth UAV": 0.144
+  },
+  {
+   "fitur": "spec_entropy",
+   "Bird": 0.638,
+   "Drone": 0.277,
+   "Aircraft": 0.892,
+   "Stealth UAV": 0.886
+  },
+  {
+   "fitur": "spec_flatness",
+   "Bird": 0.307,
+   "Drone": 0.056,
+   "Aircraft": 0.558,
+   "Stealth UAV": 0.553
+  },
+  {
+   "fitur": "spec_peak_ratio",
+   "Bird": 0.44,
+   "Drone": 0.733,
+   "Aircraft": 0.092,
+   "Stealth UAV": 0.102
+  },
+  {
+   "fitur": "band_low",
+   "Bird": 0.523,
+   "Drone": 0.012,
+   "Aircraft": 0.092,
+   "Stealth UAV": 0.094
+  },
+  {
+   "fitur": "band_mid",
+   "Bird": 0.214,
+   "Drone": 0.657,
+   "Aircraft": 0.3,
+   "Stealth UAV": 0.345
+  },
+  {
+   "fitur": "band_high",
+   "Bird": 0.263,
+   "Drone": 0.33,
+   "Aircraft": 0.609,
+   "Stealth UAV": 0.56
+  }
+ ],
+ "pasangan_r09_33_latih": 29,
+ "pasangan_r09_33_total": 528,
+ "J5_dampak": [
+  {
+   "Set fitur": "FS-18",
+   "Jumlah fitur": 18,
+   "Model": "KNN (k = 9)",
+   "Macro F1 CV": 0.7383,
+   "std": 0.0141,
+   "Selisih vs FS-18": 0.0,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set fitur": "FS-18",
+   "Jumlah fitur": 18,
+   "Model": "LDA",
+   "Macro F1 CV": 0.7009,
+   "std": 0.0104,
+   "Selisih vs FS-18": 0.0,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set fitur": "FS-ENG",
+   "Jumlah fitur": 15,
+   "Model": "KNN (k = 9)",
+   "Macro F1 CV": 0.7122,
+   "std": 0.0163,
+   "Selisih vs FS-18": -0.0261,
+   "> 1 std FS-18": true
+  },
+  {
+   "Set fitur": "FS-ENG",
+   "Jumlah fitur": 15,
+   "Model": "LDA",
+   "Macro F1 CV": 0.7104,
+   "std": 0.0134,
+   "Selisih vs FS-18": 0.0095,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set fitur": "FS-33",
+   "Jumlah fitur": 33,
+   "Model": "KNN (k = 9)",
+   "Macro F1 CV": 0.7261,
+   "std": 0.0137,
+   "Selisih vs FS-18": -0.0122,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set fitur": "FS-33",
+   "Jumlah fitur": 33,
+   "Model": "LDA",
+   "Macro F1 CV": 0.7236,
+   "std": 0.0097,
+   "Selisih vs FS-18": 0.0227,
+   "> 1 std FS-18": true
+  }
+ ],
+ "J5_jenis_objek_FSENG_macroF1": 1.0,
+ "J5_jenis_objek_FSENG_std": 0.0,
+ "J6_sfs": [
+  {
+   "jumlah_fitur": 1,
+   "fitur_ditambahkan": "amplitude_std",
+   "macro_f1": 0.6632,
+   "std": 0.0137
+  },
+  {
+   "jumlah_fitur": 2,
+   "fitur_ditambahkan": "velocity_mean",
+   "macro_f1": 0.7825,
+   "std": 0.016
+  },
+  {
+   "jumlah_fitur": 3,
+   "fitur_ditambahkan": "velocity_std",
+   "macro_f1": 0.7865,
+   "std": 0.016
+  },
+  {
+   "jumlah_fitur": 4,
+   "fitur_ditambahkan": "amp_slope",
+   "macro_f1": 0.7887,
+   "std": 0.0131
+  },
+  {
+   "jumlah_fitur": 5,
+   "fitur_ditambahkan": "amp_absdiff_mean",
+   "macro_f1": 0.7913,
+   "std": 0.0113
+  },
+  {
+   "jumlah_fitur": 6,
+   "fitur_ditambahkan": "band_low",
+   "macro_f1": 0.7876,
+   "std": 0.0141
+  },
+  {
+   "jumlah_fitur": 7,
+   "fitur_ditambahkan": "energy_std",
+   "macro_f1": 0.7885,
+   "std": 0.0102
+  },
+  {
+   "jumlah_fitur": 8,
+   "fitur_ditambahkan": "amplitude_range",
+   "macro_f1": 0.7874,
+   "std": 0.0198
+  },
+  {
+   "jumlah_fitur": 9,
+   "fitur_ditambahkan": "amplitude_max",
+   "macro_f1": 0.7882,
+   "std": 0.0175
+  },
+  {
+   "jumlah_fitur": 10,
+   "fitur_ditambahkan": "energy_range",
+   "macro_f1": 0.7853,
+   "std": 0.0141
+  },
+  {
+   "jumlah_fitur": 11,
+   "fitur_ditambahkan": "velocity_min",
+   "macro_f1": 0.7852,
+   "std": 0.0127
+  },
+  {
+   "jumlah_fitur": 12,
+   "fitur_ditambahkan": "energy_skew",
+   "macro_f1": 0.7835,
+   "std": 0.0076
+  }
+ ],
+ "FS_SEL": [
+  "amplitude_std",
+  "velocity_mean"
+ ],
+ "sfs_detik": 11.364398,
+ "FS_KOR_dibuang": [
+  "amp_absdiff_mean",
+  "amp_kurt",
+  "amp_zcr",
+  "amplitude_max",
+  "amplitude_min",
+  "amplitude_range",
+  "energy_max",
+  "energy_mean",
+  "energy_range",
+  "energy_std",
+  "spec_entropy",
+  "spec_peak_ratio",
+  "velocity_max",
+  "velocity_min",
+  "velocity_range"
+ ],
+ "J6_rf_importance_top10": {
+  "velocity_mean": 0.0886,
+  "spec_bandwidth": 0.0043,
+  "amplitude_mean": 0.0038,
+  "amplitude_std": 0.0035,
+  "energy_std": 0.0026,
+  "spec_dom_freq": 0.0026,
+  "energy_mean": 0.0023,
+  "amplitude_skew": 0.0023,
+  "band_high": 0.0022,
+  "amp_acf1": 0.0022
+ },
+ "J6_kurva_mi": [
+  {
+   "k": 1,
+   "macro_f1": 0.6632,
+   "std": 0.0137
+  },
+  {
+   "k": 2,
+   "macro_f1": 0.6462,
+   "std": 0.0199
+  },
+  {
+   "k": 3,
+   "macro_f1": 0.6578,
+   "std": 0.01
+  },
+  {
+   "k": 4,
+   "macro_f1": 0.6515,
+   "std": 0.0165
+  },
+  {
+   "k": 5,
+   "macro_f1": 0.6629,
+   "std": 0.0166
+  },
+  {
+   "k": 6,
+   "macro_f1": 0.6534,
+   "std": 0.0165
+  },
+  {
+   "k": 8,
+   "macro_f1": 0.6533,
+   "std": 0.0079
+  },
+  {
+   "k": 10,
+   "macro_f1": 0.6549,
+   "std": 0.0058
+  },
+  {
+   "k": 12,
+   "macro_f1": 0.7044,
+   "std": 0.01
+  },
+  {
+   "k": 16,
+   "macro_f1": 0.6882,
+   "std": 0.0121
+  },
+  {
+   "k": 20,
+   "macro_f1": 0.6966,
+   "std": 0.0117
+  },
+  {
+   "k": 26,
+   "macro_f1": 0.7003,
+   "std": 0.0095
+  },
+  {
+   "k": 33,
+   "macro_f1": 0.7226,
+   "std": 0.0141
+  }
+ ],
+ "J6_kurva_rf": [
+  {
+   "k": 1,
+   "macro_f1": 0.4695,
+   "std": 0.0204
+  },
+  {
+   "k": 2,
+   "macro_f1": 0.5849,
+   "std": 0.0124
+  },
+  {
+   "k": 3,
+   "macro_f1": 0.6405,
+   "std": 0.0111
+  },
+  {
+   "k": 4,
+   "macro_f1": 0.7749,
+   "std": 0.0189
+  },
+  {
+   "k": 5,
+   "macro_f1": 0.7759,
+   "std": 0.015
+  },
+  {
+   "k": 6,
+   "macro_f1": 0.7602,
+   "std": 0.0176
+  },
+  {
+   "k": 7,
+   "macro_f1": 0.7599,
+   "std": 0.0191
+  },
+  {
+   "k": 8,
+   "macro_f1": 0.7475,
+   "std": 0.0188
+  },
+  {
+   "k": 9,
+   "macro_f1": 0.7398,
+   "std": 0.0163
+  },
+  {
+   "k": 10,
+   "macro_f1": 0.7371,
+   "std": 0.0137
+  },
+  {
+   "k": 11,
+   "macro_f1": 0.7431,
+   "std": 0.0073
+  },
+  {
+   "k": 12,
+   "macro_f1": 0.732,
+   "std": 0.007
+  }
+ ],
+ "J6_perbandingan_seleksi": [
+  {
+   "Set": "FS-18",
+   "Metode": "Tanpa seleksi (fitur UTS)",
+   "Jumlah fitur": 18,
+   "Fitur": "18 fitur",
+   "Macro F1 CV": 0.7383,
+   "std": 0.0141,
+   "Selisih vs FS-18": 0.0,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set": "FS-33",
+   "Metode": "Tanpa seleksi (18 + 15 rekayasa)",
+   "Jumlah fitur": 33,
+   "Fitur": "33 fitur",
+   "Macro F1 CV": 0.7261,
+   "std": 0.0137,
+   "Selisih vs FS-18": -0.0122,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set": "FS-KOR",
+   "Metode": "Filter korelasi |r| ≥ 0,9",
+   "Jumlah fitur": 18,
+   "Fitur": "18 fitur",
+   "Macro F1 CV": 0.729,
+   "std": 0.0119,
+   "Selisih vs FS-18": -0.0093,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set": "FS-MI",
+   "Metode": "Filter MI (SelectKBest)",
+   "Jumlah fitur": 33,
+   "Fitur": "33 fitur",
+   "Macro F1 CV": 0.7261,
+   "std": 0.0137,
+   "Selisih vs FS-18": -0.0122,
+   "> 1 std FS-18": false
+  },
+  {
+   "Set": "FS-RF",
+   "Metode": "Embedded (RF permutation importance)",
+   "Jumlah fitur": 4,
+   "Fitur": "velocity_mean, spec_bandwidth, amplitude_mean, amplitude_std",
+   "Macro F1 CV": 0.7764,
+   "std": 0.0136,
+   "Selisih vs FS-18": 0.0381,
+   "> 1 std FS-18": true
+  },
+  {
+   "Set": "FS-SEL",
+   "Metode": "Wrapper SFS (KNN k = 9)",
+   "Jumlah fitur": 2,
+   "Fitur": "amplitude_std, velocity_mean",
+   "Macro F1 CV": 0.7826,
+   "std": 0.0131,
+   "Selisih vs FS-18": 0.0443,
+   "> 1 std FS-18": true
+  }
+ ],
+ "FS_MI": [
+  "amplitude_std",
+  "energy_mean",
+  "energy_std",
+  "amplitude_range",
+  "amp_acf1",
+  "energy_range",
+  "energy_max",
+  "amplitude_max",
+  "velocity_std",
+  "amplitude_min",
+  "amp_zcr",
+  "spec_flatness",
+  "spec_entropy",
+  "band_high",
+  "energy_skew",
+  "amp_acf_peak_lag",
+  "band_mid",
+  "band_low",
+  "amp_kurt",
+  "spec_centroid",
+  "amp_absdiff_mean",
+  "velocity_range",
+  "spec_peak_ratio",
+  "spec_dom_freq",
+  "velocity_max",
+  "velocity_min",
+  "velocity_mean",
+  "spec_bandwidth",
+  "amplitude_mean",
+  "amp_slope",
+  "amplitude_skew",
+  "velocity_skew",
+  "energy_min"
+ ],
+ "FS_RF": [
+  "velocity_mean",
+  "spec_bandwidth",
+  "amplitude_mean",
+  "amplitude_std"
+ ],
+ "FS_KOR_n": 18,
+ "nested_sfs_mean": 0.779261,
+ "nested_sfs_std": 0.019212,
+ "nested_sfs_set_per_fold": [
+  [
+   "amplitude_std",
+   "velocity_mean"
+  ],
+  [
+   "amplitude_std",
+   "velocity_mean",
+   "energy_skew"
+  ],
+  [
+   "amplitude_std",
+   "velocity_mean"
+  ],
+  [
+   "amplitude_std",
+   "velocity_mean",
+   "energy_skew"
+  ],
+  [
+   "amplitude_std",
+   "velocity_mean"
+  ]
+ ],
+ "sfs_cv5_tanpa_nested": 0.782528,
+ "tetanggaSEL_sama_objek": 0.999502,
+ "tetanggaSEL_sama_sisi": 0.989836,
+ "nested_sfs_detik": 34.167198,
+ "tuning_detik": 129.059169,
+ "J7_tuning": [
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-18",
+   "Kombinasi": 84,
+   "Parameter terbaik": "{'metric': 'manhattan', 'n_neighbors': 9, 'weights': 'uniform'}",
+   "Macro F1 5-fold (terpilih)": 0.744,
+   "std": 0.0142,
+   "Macro F1 5-fold (maks grid)": 0.7563
+  },
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-33",
+   "Kombinasi": 84,
+   "Parameter terbaik": "{'metric': 'manhattan', 'n_neighbors': 11, 'weights': 'uniform'}",
+   "Macro F1 5-fold (terpilih)": 0.7357,
+   "std": 0.0104,
+   "Macro F1 5-fold (maks grid)": 0.7483
+  },
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 84,
+   "Parameter terbaik": "{'metric': 'euclidean', 'n_neighbors': 9, 'weights': 'uniform'}",
+   "Macro F1 5-fold (terpilih)": 0.7825,
+   "std": 0.016,
+   "Macro F1 5-fold (maks grid)": 0.7926
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-18",
+   "Kombinasi": 7,
+   "Parameter terbaik": "{'shrinkage': 'auto'}",
+   "Macro F1 5-fold (terpilih)": 0.71,
+   "std": 0.0084,
+   "Macro F1 5-fold (maks grid)": 0.71
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-33",
+   "Kombinasi": 7,
+   "Parameter terbaik": "{'shrinkage': 'auto'}",
+   "Macro F1 5-fold (terpilih)": 0.7269,
+   "std": 0.0106,
+   "Macro F1 5-fold (maks grid)": 0.7269
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 7,
+   "Parameter terbaik": "{'shrinkage': 'auto'}",
+   "Macro F1 5-fold (terpilih)": 0.1981,
+   "std": 0.0108,
+   "Macro F1 5-fold (maks grid)": 0.1981
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-18",
+   "Kombinasi": 20,
+   "Parameter terbaik": "{'C': 1000, 'gamma': 0.01}",
+   "Macro F1 5-fold (terpilih)": 0.7764,
+   "std": 0.012,
+   "Macro F1 5-fold (maks grid)": 0.7764
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-33",
+   "Kombinasi": 20,
+   "Parameter terbaik": "{'C': 100, 'gamma': 0.01}",
+   "Macro F1 5-fold (terpilih)": 0.7683,
+   "std": 0.0157,
+   "Macro F1 5-fold (maks grid)": 0.7683
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 20,
+   "Parameter terbaik": "{'C': 10, 'gamma': 'scale'}",
+   "Macro F1 5-fold (terpilih)": 0.7905,
+   "std": 0.0156,
+   "Macro F1 5-fold (maks grid)": 0.7905
+  },
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-18",
+   "Kombinasi": 12,
+   "Parameter terbaik": "{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}",
+   "Macro F1 5-fold (terpilih)": 0.7939,
+   "std": 0.0126,
+   "Macro F1 5-fold (maks grid)": 0.7939
+  },
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-33",
+   "Kombinasi": 12,
+   "Parameter terbaik": "{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}",
+   "Macro F1 5-fold (terpilih)": 0.7933,
+   "std": 0.0176,
+   "Macro F1 5-fold (maks grid)": 0.7933
+  },
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 12,
+   "Parameter terbaik": "{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 10}",
+   "Macro F1 5-fold (terpilih)": 0.7925,
+   "std": 0.0162,
+   "Macro F1 5-fold (maks grid)": 0.7925
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-18",
+   "Kombinasi": 10,
+   "Parameter terbaik": "{'C': 1, 'l1_ratio': 0.0}",
+   "Macro F1 5-fold (terpilih)": 0.729,
+   "std": 0.0097,
+   "Macro F1 5-fold (maks grid)": 0.729
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-33",
+   "Kombinasi": 10,
+   "Parameter terbaik": "{'C': 1, 'l1_ratio': 0.0}",
+   "Macro F1 5-fold (terpilih)": 0.7391,
+   "std": 0.0078,
+   "Macro F1 5-fold (maks grid)": 0.7391
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 10,
+   "Parameter terbaik": "{'C': 10, 'l1_ratio': 0.0}",
+   "Macro F1 5-fold (terpilih)": 0.1998,
+   "std": 0.0117,
+   "Macro F1 5-fold (maks grid)": 0.1998
+  }
+ ],
+ "J8_perbandingan_cv": [
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-18",
+   "Parameter": "{'metric': 'manhattan', 'n_neighbors': 9, 'weights': 'uniform'}",
+   "Macro F1 CV": 0.7459,
+   "std": 0.0133,
+   "Min": 0.7162,
+   "Maks": 0.7668,
+   "Selisih vs KNN UTS": 0.0076,
+   "> 1 std KNN UTS": false,
+   "p terkoreksi": 0.2892
+  },
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-33",
+   "Parameter": "{'metric': 'manhattan', 'n_neighbors': 11, 'weights': 'uniform'}",
+   "Macro F1 CV": 0.7341,
+   "std": 0.0128,
+   "Min": 0.7125,
+   "Maks": 0.7567,
+   "Selisih vs KNN UTS": -0.0042,
+   "> 1 std KNN UTS": false,
+   "p terkoreksi": 0.6805
+  },
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-SEL",
+   "Parameter": "{'metric': 'euclidean', 'n_neighbors': 9, 'weights': 'uniform'}",
+   "Macro F1 CV": 0.7826,
+   "std": 0.0131,
+   "Min": 0.7625,
+   "Maks": 0.8077,
+   "Selisih vs KNN UTS": 0.0443,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-18",
+   "Parameter": "{'shrinkage': 'auto'}",
+   "Macro F1 CV": 0.7066,
+   "std": 0.011,
+   "Min": 0.6772,
+   "Maks": 0.7222,
+   "Selisih vs KNN UTS": -0.0318,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0014
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-33",
+   "Parameter": "{'shrinkage': 'auto'}",
+   "Macro F1 CV": 0.7253,
+   "std": 0.0132,
+   "Min": 0.6967,
+   "Maks": 0.7446,
+   "Selisih vs KNN UTS": -0.013,
+   "> 1 std KNN UTS": false,
+   "p terkoreksi": 0.1497
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-SEL",
+   "Parameter": "{'shrinkage': 'auto'}",
+   "Macro F1 CV": 0.1977,
+   "std": 0.0084,
+   "Min": 0.1847,
+   "Maks": 0.2185,
+   "Selisih vs KNN UTS": -0.5406,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-18",
+   "Parameter": "{'C': 1000, 'gamma': 0.01}",
+   "Macro F1 CV": 0.7748,
+   "std": 0.0084,
+   "Min": 0.7587,
+   "Maks": 0.7923,
+   "Selisih vs KNN UTS": 0.0365,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-33",
+   "Parameter": "{'C': 100, 'gamma': 0.01}",
+   "Macro F1 CV": 0.7694,
+   "std": 0.0117,
+   "Min": 0.7441,
+   "Maks": 0.7914,
+   "Selisih vs KNN UTS": 0.0311,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0005
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-SEL",
+   "Parameter": "{'C': 10, 'gamma': 'scale'}",
+   "Macro F1 CV": 0.7899,
+   "std": 0.0129,
+   "Min": 0.7686,
+   "Maks": 0.8167,
+   "Selisih vs KNN UTS": 0.0516,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-18",
+   "Parameter": "{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}",
+   "Macro F1 CV": 0.7923,
+   "std": 0.0115,
+   "Min": 0.7707,
+   "Maks": 0.8092,
+   "Selisih vs KNN UTS": 0.054,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-33",
+   "Parameter": "{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}",
+   "Macro F1 CV": 0.7922,
+   "std": 0.0128,
+   "Min": 0.7664,
+   "Maks": 0.8219,
+   "Selisih vs KNN UTS": 0.0539,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-SEL",
+   "Parameter": "{'max_depth': 8, 'max_features': 'sqrt', 'min_samples_leaf': 10}",
+   "Macro F1 CV": 0.792,
+   "std": 0.0142,
+   "Min": 0.7667,
+   "Maks": 0.8175,
+   "Selisih vs KNN UTS": 0.0536,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-18",
+   "Parameter": "{'C': 1, 'l1_ratio': 0.0}",
+   "Macro F1 CV": 0.727,
+   "std": 0.0095,
+   "Min": 0.7136,
+   "Maks": 0.7449,
+   "Selisih vs KNN UTS": -0.0113,
+   "> 1 std KNN UTS": false,
+   "p terkoreksi": 0.2097
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-33",
+   "Parameter": "{'C': 1, 'l1_ratio': 0.0}",
+   "Macro F1 CV": 0.7376,
+   "std": 0.0112,
+   "Min": 0.7144,
+   "Maks": 0.7511,
+   "Selisih vs KNN UTS": -0.0007,
+   "> 1 std KNN UTS": false,
+   "p terkoreksi": 0.9273
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-SEL",
+   "Parameter": "{'C': 10, 'l1_ratio': 0.0}",
+   "Macro F1 CV": 0.1992,
+   "std": 0.0093,
+   "Min": 0.1847,
+   "Maks": 0.2212,
+   "Selisih vs KNN UTS": -0.5392,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  }
+ ],
+ "J8_terbaik_per_model": [
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-18",
+   "Parameter": "{'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 5}",
+   "Macro F1 CV": 0.7923,
+   "std": 0.0115,
+   "Min": 0.7707,
+   "Maks": 0.8092,
+   "Selisih vs KNN UTS": 0.054,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-SEL",
+   "Parameter": "{'C': 10, 'gamma': 'scale'}",
+   "Macro F1 CV": 0.7899,
+   "std": 0.0129,
+   "Min": 0.7686,
+   "Maks": 0.8167,
+   "Selisih vs KNN UTS": 0.0516,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-SEL",
+   "Parameter": "{'metric': 'euclidean', 'n_neighbors': 9, 'weights': 'uniform'}",
+   "Macro F1 CV": 0.7826,
+   "std": 0.0131,
+   "Min": 0.7625,
+   "Maks": 0.8077,
+   "Selisih vs KNN UTS": 0.0443,
+   "> 1 std KNN UTS": true,
+   "p terkoreksi": 0.0
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-33",
+   "Parameter": "{'C': 1, 'l1_ratio': 0.0}",
+   "Macro F1 CV": 0.7376,
+   "std": 0.0112,
+   "Min": 0.7144,
+   "Maks": 0.7511,
+   "Selisih vs KNN UTS": -0.0007,
+   "> 1 std KNN UTS": false,
+   "p terkoreksi": 0.9273
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-33",
+   "Parameter": "{'shrinkage': 'auto'}",
+   "Macro F1 CV": 0.7253,
+   "std": 0.0132,
+   "Min": 0.6967,
+   "Maks": 0.7446,
+   "Selisih vs KNN UTS": -0.013,
+   "> 1 std KNN UTS": false,
+   "p terkoreksi": 0.1497
+  }
+ ],
+ "J8_diagnosis_linear_FSSEL": {
+  "LDA": {
+   "macro_f1_oof": 0.19823147679111994,
+   "jumlah_prediksi": {
+    "Low": 1628,
+    "High": 609,
+    "Medium": 3
+   },
+   "crosstab": [
+    [
+     583,
+     0,
+     324
+    ],
+    [
+     435,
+     1,
+     199
+    ],
+    [
+     610,
+     2,
+     86
+    ]
+   ]
+  },
+  "Logistic Regression": {
+   "macro_f1_oof": 0.1999574759376037,
+   "jumlah_prediksi": {
+    "Low": 1623,
+    "High": 612,
+    "Medium": 5
+   },
+   "crosstab": [
+    [
+     583,
+     0,
+     324
+    ],
+    [
+     435,
+     1,
+     199
+    ],
+    [
+     605,
+     4,
+     89
+    ]
+   ]
+  },
+  "rerata_amplitude_std_per_objek": {
+   "Aircraft": 0.211,
+   "Stealth UAV": 0.521,
+   "Drone": 0.729,
+   "Bird": 0.925
+  }
+ },
+ "J8_berpasangan_vs_knn_terbaik": [
+  {
+   "Pembanding": "Random Forest (FS-18)",
+   "Selisih vs KNN terbaik": 0.0097,
+   "> 1 std KNN terbaik": false,
+   "menang (dari 15)": 12,
+   "p terkoreksi": 0.1518
+  },
+  {
+   "Pembanding": "SVM (RBF) (FS-SEL)",
+   "Selisih vs KNN terbaik": 0.0074,
+   "> 1 std KNN terbaik": false,
+   "menang (dari 15)": 11,
+   "p terkoreksi": 0.1455
+  },
+  {
+   "Pembanding": "Logistic Regression (FS-33)",
+   "Selisih vs KNN terbaik": -0.045,
+   "> 1 std KNN terbaik": true,
+   "menang (dari 15)": 0,
+   "p terkoreksi": 0.0001
+  },
+  {
+   "Pembanding": "LDA (FS-33)",
+   "Selisih vs KNN terbaik": -0.0572,
+   "> 1 std KNN terbaik": true,
+   "menang (dari 15)": 0,
+   "p terkoreksi": 0.0
+  }
+ ],
+ "knn_terbaik_kunci": "J8 | KNN | FS-SEL",
+ "J8_nested": [
+  {
+   "Model": "Random Forest",
+   "Set fitur": "FS-18",
+   "Macro F1 nested": 0.793,
+   "std nested": 0.014,
+   "Macro F1 5-fold (tuning)": 0.7939,
+   "Bias optimistis": 0.0009
+  },
+  {
+   "Model": "SVM (RBF)",
+   "Set fitur": "FS-SEL",
+   "Macro F1 nested": 0.79,
+   "std nested": 0.0178,
+   "Macro F1 5-fold (tuning)": 0.7905,
+   "Bias optimistis": 0.0005
+  },
+  {
+   "Model": "KNN",
+   "Set fitur": "FS-SEL",
+   "Macro F1 nested": 0.7794,
+   "std nested": 0.0192,
+   "Macro F1 5-fold (tuning)": 0.7825,
+   "Bias optimistis": 0.0031
+  },
+  {
+   "Model": "Logistic Regression",
+   "Set fitur": "FS-33",
+   "Macro F1 nested": 0.733,
+   "std nested": 0.007,
+   "Macro F1 5-fold (tuning)": 0.7391,
+   "Bias optimistis": 0.0062
+  },
+  {
+   "Model": "LDA",
+   "Set fitur": "FS-33",
+   "Macro F1 nested": 0.7257,
+   "std nested": 0.0089,
+   "Macro F1 5-fold (tuning)": 0.7269,
+   "Bias optimistis": 0.0012
+  }
+ ],
+ "nested_detik": 288.796792,
+ "J8_uji": [
+  {
+   "Model": "KNN k = 9, FS-18 (UTS)",
+   "macro_f1": 0.722,
+   "akurasi": 0.7518,
+   "presisi_macro": 0.7302,
+   "recall_macro": 0.7325,
+   "recall_low": 0.8451,
+   "recall_medium": 0.4151,
+   "recall_high": 0.9371
+  },
+  {
+   "Model": "Random Forest, FS-18",
+   "macro_f1": 0.7957,
+   "akurasi": 0.8179,
+   "presisi_macro": 0.8048,
+   "recall_macro": 0.8005,
+   "recall_low": 0.9115,
+   "recall_medium": 0.5472,
+   "recall_high": 0.9429
+  },
+  {
+   "Model": "SVM (RBF), FS-SEL",
+   "macro_f1": 0.7955,
+   "akurasi": 0.8161,
+   "presisi_macro": 0.8019,
+   "recall_macro": 0.7998,
+   "recall_low": 0.9027,
+   "recall_medium": 0.5597,
+   "recall_high": 0.9371
+  },
+  {
+   "Model": "KNN, FS-SEL",
+   "macro_f1": 0.7779,
+   "akurasi": 0.8036,
+   "presisi_macro": 0.7886,
+   "recall_macro": 0.7841,
+   "recall_low": 0.9115,
+   "recall_medium": 0.5094,
+   "recall_high": 0.9314
+  },
+  {
+   "Model": "Logistic Regression, FS-33",
+   "macro_f1": 0.7252,
+   "akurasi": 0.7518,
+   "presisi_macro": 0.7327,
+   "recall_macro": 0.7295,
+   "recall_low": 0.885,
+   "recall_medium": 0.4465,
+   "recall_high": 0.8571
+  },
+  {
+   "Model": "LDA, FS-33",
+   "macro_f1": 0.7142,
+   "akurasi": 0.7393,
+   "presisi_macro": 0.7205,
+   "recall_macro": 0.7166,
+   "recall_low": 0.8805,
+   "recall_medium": 0.4465,
+   "recall_high": 0.8229
+  }
+ ],
+ "J8_confusion": {
+  "KNN k = 9, FS-18 (UTS)": [
+   [
+    191,
+    34,
+    1
+   ],
+   [
+    54,
+    66,
+    39
+   ],
+   [
+    5,
+    6,
+    164
+   ]
+  ],
+  "KNN, FS-SEL": [
+   [
+    206,
+    19,
+    1
+   ],
+   [
+    36,
+    81,
+    42
+   ],
+   [
+    0,
+    12,
+    163
+   ]
+  ],
+  "Random Forest, FS-18": [
+   [
+    206,
+    20,
+    0
+   ],
+   [
+    33,
+    87,
+    39
+   ],
+   [
+    0,
+    10,
+    165
+   ]
+  ]
+ },
+ "J8_kesalahan_objek": [
+  {
+   "Model": "KNN k = 9, FS-18 (UTS)",
+   "Bird": 0.11765,
+   "Drone": 0.30882,
+   "Aircraft": 0.4094,
+   "Stealth UAV": 0.14388,
+   "Median jarak ke q66 (salah)": 0.00113,
+   "Median jarak ke q66 (benar)": 0.0024,
+   "Total salah": 139
+  },
+  {
+   "Model": "KNN, FS-SEL",
+   "Bird": 0.125,
+   "Drone": 0.29412,
+   "Aircraft": 0.20805,
+   "Stealth UAV": 0.15827,
+   "Median jarak ke q66 (salah)": 0.00206,
+   "Median jarak ke q66 (benar)": 0.00165,
+   "Total salah": 110
+  },
+  {
+   "Model": "Random Forest, FS-18",
+   "Bird": 0.11765,
+   "Drone": 0.30147,
+   "Aircraft": 0.16779,
+   "Stealth UAV": 0.14388,
+   "Median jarak ke q66 (salah)": 0.00267,
+   "Median jarak ke q66 (benar)": 0.00162,
+   "Total salah": 102
+  }
+ ],
+ "salah_tapi_sesuai_aturan | KNN k = 9, FS-18 (UTS)": 85,
+ "jumlah_salah | KNN k = 9, FS-18 (UTS)": 139,
+ "salah_tapi_sesuai_aturan | KNN, FS-SEL": 96,
+ "jumlah_salah | KNN, FS-SEL": 110,
+ "salah_tapi_sesuai_aturan | Random Forest, FS-18": 98,
+ "jumlah_salah | Random Forest, FS-18": 102,
+ "S1_knn5_FS18_f1": 0.91501,
+ "S1_knn5_FS18_std": 0.013927,
+ "S1_knnSEL_f1": 0.994586,
+ "S1_knnSEL_std": 0.002027,
+ "S1_knnSEL_akurasi": 0.995089
+}

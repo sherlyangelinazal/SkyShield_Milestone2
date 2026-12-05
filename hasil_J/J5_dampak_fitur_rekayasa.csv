@@ -1,0 +1,7 @@
+Set fitur,Jumlah fitur,Model,Macro F1 CV,std,Selisih vs FS-18,> 1 std FS-18
+FS-18,18,KNN (k = 9),0.7383,0.0141,0.0,False
+FS-18,18,LDA,0.7009,0.0104,0.0,False
+FS-ENG,15,KNN (k = 9),0.7122,0.0163,-0.0261,True
+FS-ENG,15,LDA,0.7104,0.0134,0.0095,False
+FS-33,33,KNN (k = 9),0.7261,0.0137,-0.0122,False
+FS-33,33,LDA,0.7236,0.0097,0.0227,True

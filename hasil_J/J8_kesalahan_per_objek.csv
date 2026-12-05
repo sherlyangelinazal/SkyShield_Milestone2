@@ -1,0 +1,4 @@
+Model,Bird,Drone,Aircraft,Stealth UAV,Median jarak ke q66 (salah),Median jarak ke q66 (benar),Total salah
+"KNN k = 9, FS-18 (UTS)",0.11765,0.30882,0.4094,0.14388,0.00113,0.0024,139
+"KNN, FS-SEL",0.125,0.29412,0.20805,0.15827,0.00206,0.00165,110
+"Random Forest, FS-18",0.11765,0.30147,0.16779,0.14388,0.00267,0.00162,102

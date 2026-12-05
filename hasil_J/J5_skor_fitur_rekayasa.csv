@@ -1,0 +1,16 @@
+fitur,F_jenis_objek,MI_marginal,MI_kondisional_DA
+amp_acf1,6528.8746,0.3486,0.2823
+spec_flatness,13995.9108,0.2815,0.2676
+amp_zcr,7045.0878,0.2786,0.1497
+spec_entropy,11809.5935,0.2596,0.2117
+band_high,432.7965,0.2544,0.1807
+amp_acf_peak_lag,478.6473,0.2189,0.1267
+band_mid,503.8841,0.204,0.1965
+band_low,4843.1491,0.2002,0.1231
+amp_kurt,3234.4093,0.1989,0.1158
+spec_centroid,3807.0696,0.1889,0.2247
+amp_absdiff_mean,11944.5995,0.1809,0.1395
+spec_dom_freq,618.5596,0.171,0.0691
+spec_peak_ratio,6162.8182,0.1518,0.2128
+spec_bandwidth,22473.74,0.1266,0.2122
+amp_slope,4158.1189,0.1247,0.1318

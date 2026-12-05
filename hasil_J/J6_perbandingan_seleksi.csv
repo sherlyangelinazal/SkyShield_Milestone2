@@ -1,0 +1,7 @@
+Set,Metode,Jumlah fitur,Fitur,Macro F1 CV,std,Selisih vs FS-18,> 1 std FS-18
+FS-18,Tanpa seleksi (fitur UTS),18,18 fitur,0.7383,0.0141,0.0,False
+FS-33,Tanpa seleksi (18 + 15 rekayasa),33,33 fitur,0.7261,0.0137,-0.0122,False
+FS-KOR,"Filter korelasi |r| ≥ 0,9",18,18 fitur,0.729,0.0119,-0.0093,False
+FS-MI,Filter MI (SelectKBest),33,33 fitur,0.7261,0.0137,-0.0122,False
+FS-RF,Embedded (RF permutation importance),4,"velocity_mean, spec_bandwidth, amplitude_mean, amplitude_std",0.7764,0.0136,0.0381,True
+FS-SEL,Wrapper SFS (KNN k = 9),2,"amplitude_std, velocity_mean",0.7826,0.0131,0.0443,True
