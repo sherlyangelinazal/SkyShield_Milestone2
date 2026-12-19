@@ -1,0 +1,4 @@
+Model,recall_Low,recall_Medium,recall_High,total_salah,akibat_noise,kesalahan_model,salah_Bird,salah_Drone,salah_Aircraft,salah_Stealth UAV
+KNN FS-SEL (Eksperimen A),0.9063,0.5181,0.9413,432,403,29,0.1152,0.2855,0.216,0.1551
+Random Forest FS-18,0.9129,0.548,0.9341,412,400,12,0.1064,0.273,0.2015,0.1551
+KNN FS-18 (UTS),0.8589,0.4583,0.9198,528,359,169,0.1064,0.2908,0.3902,0.1586

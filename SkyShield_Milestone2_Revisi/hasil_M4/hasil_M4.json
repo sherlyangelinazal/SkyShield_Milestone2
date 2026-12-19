@@ -1,0 +1,605 @@
+{
+ "versi_sklearn": "1.9.1",
+ "versi_imblearn": "0.14.2",
+ "q66": 0.007614,
+ "n_latih": 2240,
+ "n_uji": 560,
+ "M4_1_reproduksi": [
+  {
+   "Model": "KNN k=9, FS-18 (UTS)",
+   "Macro F1 Milestone 2": 0.7383,
+   "Macro F1 reproduksi": 0.7383,
+   "std": 0.0141
+  },
+  {
+   "Model": "KNN, FS-SEL",
+   "Macro F1 Milestone 2": 0.7826,
+   "Macro F1 reproduksi": 0.7826,
+   "std": 0.0131
+  },
+  {
+   "Model": "Random Forest, FS-18",
+   "Macro F1 Milestone 2": 0.7923,
+   "Macro F1 reproduksi": 0.7923,
+   "std": 0.0115
+  },
+  {
+   "Model": "SVM (RBF), FS-SEL",
+   "Macro F1 Milestone 2": 0.7899,
+   "Macro F1 reproduksi": 0.7899,
+   "std": 0.0129
+  }
+ ],
+ "M4_2_diagnosis": [
+  {
+   "Model": "KNN FS-SEL (Eksperimen A)",
+   "recall_Low": 0.9063,
+   "recall_Medium": 0.5181,
+   "recall_High": 0.9413,
+   "total_salah": 432,
+   "akibat_noise": 403,
+   "kesalahan_model": 29,
+   "salah_Bird": 0.1152,
+   "salah_Drone": 0.2855,
+   "salah_Aircraft": 0.216,
+   "salah_Stealth UAV": 0.1551
+  },
+  {
+   "Model": "Random Forest FS-18",
+   "recall_Low": 0.9129,
+   "recall_Medium": 0.548,
+   "recall_High": 0.9341,
+   "total_salah": 412,
+   "akibat_noise": 400,
+   "kesalahan_model": 12,
+   "salah_Bird": 0.1064,
+   "salah_Drone": 0.273,
+   "salah_Aircraft": 0.2015,
+   "salah_Stealth UAV": 0.1551
+  },
+  {
+   "Model": "KNN FS-18 (UTS)",
+   "recall_Low": 0.8589,
+   "recall_Medium": 0.4583,
+   "recall_High": 0.9198,
+   "total_salah": 528,
+   "akibat_noise": 359,
+   "kesalahan_model": 169,
+   "salah_Bird": 0.1064,
+   "salah_Drone": 0.2908,
+   "salah_Aircraft": 0.3902,
+   "salah_Stealth UAV": 0.1586
+  }
+ ],
+ "M4_3_tuning": [
+  {
+   "Model": "Gradient Boosting",
+   "Set fitur": "FS-18",
+   "Kombinasi": 8,
+   "Parameter terbaik": "{'learning_rate': 0.05, 'max_depth': 2, 'n_estimators': 100, 'subsample': 0.8}",
+   "Macro F1 5-fold": 0.7883,
+   "std": 0.015,
+   "Detik": 38.0935
+  },
+  {
+   "Model": "Gradient Boosting",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 8,
+   "Parameter terbaik": "{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100, 'subsample': 0.8}",
+   "Macro F1 5-fold": 0.7911,
+   "std": 0.0187,
+   "Detik": 8.4292
+  },
+  {
+   "Model": "HistGradientBoosting",
+   "Set fitur": "FS-18",
+   "Kombinasi": 32,
+   "Parameter terbaik": "{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_iter': 100, 'max_leaf_nodes': 8, 'min_samples_leaf': 50}",
+   "Macro F1 5-fold": 0.7865,
+   "std": 0.0139,
+   "Detik": 31.4155
+  },
+  {
+   "Model": "HistGradientBoosting",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 32,
+   "Parameter terbaik": "{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_iter': 100, 'max_leaf_nodes': 8, 'min_samples_leaf': 50}",
+   "Macro F1 5-fold": 0.7886,
+   "std": 0.0184,
+   "Detik": 18.9653
+  },
+  {
+   "Model": "Extra Trees",
+   "Set fitur": "FS-18",
+   "Kombinasi": 9,
+   "Parameter terbaik": "{'max_features': 1.0, 'min_samples_leaf': 5}",
+   "Macro F1 5-fold": 0.7935,
+   "std": 0.0142,
+   "Detik": 13.659
+  },
+  {
+   "Model": "Extra Trees",
+   "Set fitur": "FS-SEL",
+   "Kombinasi": 9,
+   "Parameter terbaik": "{'max_features': 1.0, 'min_samples_leaf': 10}",
+   "Macro F1 5-fold": 0.7946,
+   "std": 0.0169,
+   "Detik": 6.629
+  }
+ ],
+ "M4_4_perbandingan": [
+  {
+   "Model": "Extra Trees, FS-18",
+   "Macro F1 (15 pembagian)": 0.7933,
+   "std": 0.012,
+   "Min": 0.7686,
+   "Maks": 0.811,
+   "Selisih vs KNN FS-SEL": 0.0107,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 14,
+   "p terkoreksi": 0.04
+  },
+  {
+   "Model": "Extra Trees, FS-SEL",
+   "Macro F1 (15 pembagian)": 0.7931,
+   "std": 0.0124,
+   "Min": 0.7664,
+   "Maks": 0.8187,
+   "Selisih vs KNN FS-SEL": 0.0105,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 13,
+   "p terkoreksi": 0.0767
+  },
+  {
+   "Model": "Random Forest, FS-18",
+   "Macro F1 (15 pembagian)": 0.7923,
+   "std": 0.0115,
+   "Min": 0.7707,
+   "Maks": 0.8092,
+   "Selisih vs KNN FS-SEL": 0.0097,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 12,
+   "p terkoreksi": 0.1518
+  },
+  {
+   "Model": "Gradient Boosting, FS-SEL",
+   "Macro F1 (15 pembagian)": 0.7902,
+   "std": 0.0147,
+   "Min": 0.7603,
+   "Maks": 0.8182,
+   "Selisih vs KNN FS-SEL": 0.0076,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 13,
+   "p terkoreksi": 0.2423
+  },
+  {
+   "Model": "SVM (RBF), FS-SEL",
+   "Macro F1 (15 pembagian)": 0.7899,
+   "std": 0.0129,
+   "Min": 0.7686,
+   "Maks": 0.8167,
+   "Selisih vs KNN FS-SEL": 0.0074,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 11,
+   "p terkoreksi": 0.1455
+  },
+  {
+   "Model": "Gradient Boosting, FS-18",
+   "Macro F1 (15 pembagian)": 0.7892,
+   "std": 0.0116,
+   "Min": 0.7664,
+   "Maks": 0.8118,
+   "Selisih vs KNN FS-SEL": 0.0066,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 11,
+   "p terkoreksi": 0.1675
+  },
+  {
+   "Model": "HistGradientBoosting, FS-18",
+   "Macro F1 (15 pembagian)": 0.7868,
+   "std": 0.0109,
+   "Min": 0.7645,
+   "Maks": 0.8071,
+   "Selisih vs KNN FS-SEL": 0.0042,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 9,
+   "p terkoreksi": 0.4372
+  },
+  {
+   "Model": "HistGradientBoosting, FS-SEL",
+   "Macro F1 (15 pembagian)": 0.7866,
+   "std": 0.0153,
+   "Min": 0.7593,
+   "Maks": 0.8175,
+   "Selisih vs KNN FS-SEL": 0.004,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 8,
+   "p terkoreksi": 0.5463
+  },
+  {
+   "Model": "KNN, FS-SEL",
+   "Macro F1 (15 pembagian)": 0.7826,
+   "std": 0.0131,
+   "Min": 0.7625,
+   "Maks": 0.8077,
+   "Selisih vs KNN FS-SEL": 0.0,
+   "> 1 std KNN FS-SEL?": false,
+   "Unggul pada (dari 15)": 0,
+   "p terkoreksi": 1.0
+  },
+  {
+   "Model": "KNN k=9, FS-18 (UTS)",
+   "Macro F1 (15 pembagian)": 0.7383,
+   "std": 0.0141,
+   "Min": 0.7083,
+   "Maks": 0.7615,
+   "Selisih vs KNN FS-SEL": -0.0443,
+   "> 1 std KNN FS-SEL?": true,
+   "Unggul pada (dari 15)": 0,
+   "p terkoreksi": 0.0
+  }
+ ],
+ "model_skor_tertinggi": "Extra Trees, FS-18",
+ "kandidat_terpilih": "KNN, FS-SEL",
+ "model_baru_terbaik_B": "Extra Trees, FS-18",
+ "M4_5_roc_pr_oof": [
+  {
+   "Model": "A: KNN FS-SEL",
+   "ROC-AUC Low": 0.939,
+   "ROC-AUC Medium": 0.7526,
+   "ROC-AUC High": 0.9433,
+   "ROC-AUC macro": 0.8783,
+   "AP Low": 0.865,
+   "AP Medium": 0.5769,
+   "AP High": 0.8102,
+   "AP macro": 0.7507
+  },
+  {
+   "Model": "RF FS-18",
+   "ROC-AUC Low": 0.9466,
+   "ROC-AUC Medium": 0.7751,
+   "ROC-AUC High": 0.9505,
+   "ROC-AUC macro": 0.8907,
+   "AP Low": 0.8852,
+   "AP Medium": 0.6465,
+   "AP High": 0.8156,
+   "AP macro": 0.7824
+  },
+  {
+   "Model": "B: Extra Trees, FS-18",
+   "ROC-AUC Low": 0.9456,
+   "ROC-AUC Medium": 0.7672,
+   "ROC-AUC High": 0.948,
+   "ROC-AUC macro": 0.8869,
+   "AP Low": 0.8741,
+   "AP Medium": 0.646,
+   "AP High": 0.8091,
+   "AP macro": 0.7764
+  }
+ ],
+ "M4_5_prevalensi_latih": {
+  "Low": 0.4049,
+  "Medium": 0.2835,
+  "High": 0.3116
+ },
+ "M4_6a": [
+  {
+   "Validasi": "KFold biasa (5x3, shuffle)",
+   "Penyimpangan maks proporsi Low": 0.0433,
+   "Medium": 0.029,
+   "High": 0.0522,
+   "Std proporsi Medium antar-fold": 0.0161,
+   "Macro F1 KNN FS-SEL": 0.7768,
+   "std": 0.0134
+  },
+  {
+   "Validasi": "StratifiedKFold (5x3)",
+   "Penyimpangan maks proporsi Low": 0.0013,
+   "Medium": 0.0,
+   "High": 0.0013,
+   "Std proporsi Medium antar-fold": 0.0,
+   "Macro F1 KNN FS-SEL": 0.7826,
+   "std": 0.0131
+  }
+ ],
+ "M4_6b": [
+  {
+   "Split x ulangan": "5 x 1",
+   "Jumlah pembagian": 5,
+   "Macro F1 (seed 42)": 0.7825,
+   "std antar-pembagian": 0.016,
+   "std rata-rata antar-5-seed": 0.0032,
+   "Detik (5 seed)": 0.2195
+  },
+  {
+   "Split x ulangan": "5 x 3",
+   "Jumlah pembagian": 15,
+   "Macro F1 (seed 42)": 0.7826,
+   "std antar-pembagian": 0.0131,
+   "std rata-rata antar-5-seed": 0.0015,
+   "Detik (5 seed)": 0.4492
+  },
+  {
+   "Split x ulangan": "5 x 5",
+   "Jumlah pembagian": 25,
+   "Macro F1 (seed 42)": 0.7813,
+   "std antar-pembagian": 0.0121,
+   "std rata-rata antar-5-seed": 0.0008,
+   "Detik (5 seed)": 0.6578
+  },
+  {
+   "Split x ulangan": "10 x 3",
+   "Jumlah pembagian": 30,
+   "Macro F1 (seed 42)": 0.7825,
+   "std antar-pembagian": 0.0232,
+   "std rata-rata antar-5-seed": 0.0014,
+   "Detik (5 seed)": 0.7201
+  }
+ ],
+ "M4_7_ketimpangan": [
+  {
+   "Model": "KNN FS-SEL",
+   "Penanganan": "tanpa penanganan",
+   "f1_macro": 0.7826,
+   "prec_Medium": 0.7286,
+   "rec_Medium": 0.5197,
+   "f1_Medium": 0.6062,
+   "rec_High": 0.9379,
+   "std_macro_F1": 0.0131
+  },
+  {
+   "Model": "KNN FS-SEL",
+   "Penanganan": "SMOTE",
+   "f1_macro": 0.7646,
+   "prec_Medium": 0.6464,
+   "rec_Medium": 0.5402,
+   "f1_Medium": 0.5881,
+   "rec_High": 0.8973,
+   "std_macro_F1": 0.0142
+  },
+  {
+   "Model": "RF FS-18",
+   "Penanganan": "tanpa penanganan",
+   "f1_macro": 0.7923,
+   "prec_Medium": 0.7325,
+   "rec_Medium": 0.5465,
+   "f1_Medium": 0.6256,
+   "rec_High": 0.9341,
+   "std_macro_F1": 0.0115
+  },
+  {
+   "Model": "RF FS-18",
+   "Penanganan": "class_weight",
+   "f1_macro": 0.7896,
+   "prec_Medium": 0.7162,
+   "rec_Medium": 0.5538,
+   "f1_Medium": 0.6241,
+   "rec_High": 0.9274,
+   "std_macro_F1": 0.0113
+  },
+  {
+   "Model": "RF FS-18",
+   "Penanganan": "SMOTE",
+   "f1_macro": 0.7896,
+   "prec_Medium": 0.7136,
+   "rec_Medium": 0.5564,
+   "f1_Medium": 0.6247,
+   "rec_High": 0.9264,
+   "std_macro_F1": 0.0117
+  },
+  {
+   "Model": "B: Extra Trees, FS-18",
+   "Penanganan": "tanpa penanganan",
+   "f1_macro": 0.7933,
+   "prec_Medium": 0.7392,
+   "rec_Medium": 0.5433,
+   "f1_Medium": 0.6259,
+   "rec_High": 0.9389,
+   "std_macro_F1": 0.012
+  },
+  {
+   "Model": "B: Extra Trees, FS-18",
+   "Penanganan": "class_weight",
+   "f1_macro": 0.7909,
+   "prec_Medium": 0.7264,
+   "rec_Medium": 0.5465,
+   "f1_Medium": 0.6233,
+   "rec_High": 0.935,
+   "std_macro_F1": 0.0119
+  },
+  {
+   "Model": "B: Extra Trees, FS-18",
+   "Penanganan": "SMOTE",
+   "f1_macro": 0.7895,
+   "prec_Medium": 0.7161,
+   "rec_Medium": 0.5517,
+   "f1_Medium": 0.6229,
+   "rec_High": 0.9288,
+   "std_macro_F1": 0.0102
+  }
+ ],
+ "M4_8_threshold": [
+  {
+   "Model": "KNN, FS-SEL",
+   "F1 macro argmax": 0.7826,
+   "std argmax": 0.0131,
+   "Recall High argmax": 0.9379,
+   "Kriteria 1: t Medium terpilih": 0.46,
+   "F1 macro pada t": 0.7826,
+   "std pada t": 0.0131,
+   "Recall Medium pada t": 0.5197,
+   "Recall Medium argmax": 0.5197,
+   "Recall High pada t": 0.9379,
+   "Selisih F1 vs argmax": 0.0,
+   "std selisih": 0.0,
+   "Pembagian dengan selisih > 0 (dari 15)": 0,
+   "t optimal per pembagian (rata-rata)": 0.452,
+   "t optimal std": 0.0299,
+   "t optimal min": 0.34,
+   "t optimal maks": 0.46,
+   "t Medium tanpa syarat recall High": 0.46,
+   "F1 macro pada t tanpa syarat": 0.7826,
+   "Recall High pada t tanpa syarat": 0.9379,
+   "Kriteria 2: t High terpilih (recall High >= 0,95)": 0.44,
+   "Recall High pada t High": 0.9532,
+   "std recall High antar-pembagian": 0.0192,
+   "Pembagian dengan recall High >= 0,95 (dari 15)": 9,
+   "t High terbesar per pembagian (rata-rata)": 0.4114,
+   "t High per pembagian std": 0.1232,
+   "t High per pembagian min": 0.22,
+   "t High per pembagian maks": 0.54,
+   "Pembagian yang dapat mencapai recall High >= 0,95": 14,
+   "F1 macro pada t High": 0.7823
+  },
+  {
+   "Model": "Extra Trees, FS-18",
+   "F1 macro argmax": 0.7933,
+   "std argmax": 0.012,
+   "Recall High argmax": 0.9389,
+   "Kriteria 1: t Medium terpilih": 0.5,
+   "F1 macro pada t": 0.7933,
+   "std pada t": 0.012,
+   "Recall Medium pada t": 0.5433,
+   "Recall Medium argmax": 0.5433,
+   "Recall High pada t": 0.9389,
+   "Selisih F1 vs argmax": 0.0,
+   "std selisih": 0.0,
+   "Pembagian dengan selisih > 0 (dari 15)": 0,
+   "t optimal per pembagian (rata-rata)": 0.4547,
+   "t optimal std": 0.0278,
+   "t optimal min": 0.4,
+   "t optimal maks": 0.5,
+   "t Medium tanpa syarat recall High": 0.5,
+   "F1 macro pada t tanpa syarat": 0.7933,
+   "Recall High pada t tanpa syarat": 0.9389,
+   "Kriteria 2: t High terpilih (recall High >= 0,95)": 0.3,
+   "Recall High pada t High": 0.9527,
+   "std recall High antar-pembagian": 0.0198,
+   "Pembagian dengan recall High >= 0,95 (dari 15)": 9,
+   "t High terbesar per pembagian (rata-rata)": 0.3843,
+   "t High per pembagian std": 0.1274,
+   "t High per pembagian min": 0.22,
+   "t High per pembagian maks": 0.6,
+   "Pembagian yang dapat mencapai recall High >= 0,95": 14,
+   "F1 macro pada t High": 0.7884
+  }
+ ],
+ "ambang_terpilih": {
+  "KNN, FS-SEL": {
+   "t_medium": 0.46,
+   "t_high": 0.44
+  },
+  "Extra Trees, FS-18": {
+   "t_medium": 0.5,
+   "t_high": 0.3
+  }
+ },
+ "M4_9_hasil_uji": [
+  {
+   "Model": "KNN k=9, FS-18 (UTS)",
+   "Akurasi": 0.7518,
+   "Presisi macro": 0.7302,
+   "Recall macro": 0.7325,
+   "Macro F1": 0.722,
+   "Recall Low": 0.8451,
+   "Recall Medium": 0.4151,
+   "Recall High": 0.9371,
+   "ROC-AUC macro": 0.8622,
+   "AP macro": 0.7325,
+   "Total salah": 139,
+   "Akibat noise": 85,
+   "Kesalahan model": 54,
+   "Detik latih": 0.0041
+  },
+  {
+   "Model": "A: KNN FS-SEL",
+   "Akurasi": 0.8036,
+   "Presisi macro": 0.7886,
+   "Recall macro": 0.7841,
+   "Macro F1": 0.7779,
+   "Recall Low": 0.9115,
+   "Recall Medium": 0.5094,
+   "Recall High": 0.9314,
+   "ROC-AUC macro": 0.8808,
+   "AP macro": 0.7512,
+   "Total salah": 110,
+   "Akibat noise": 96,
+   "Kesalahan model": 14,
+   "Detik latih": 0.0032
+  },
+  {
+   "Model": "RF FS-18",
+   "Akurasi": 0.8179,
+   "Presisi macro": 0.8048,
+   "Recall macro": 0.8005,
+   "Macro F1": 0.7957,
+   "Recall Low": 0.9115,
+   "Recall Medium": 0.5472,
+   "Recall High": 0.9429,
+   "ROC-AUC macro": 0.8878,
+   "AP macro": 0.7823,
+   "Total salah": 102,
+   "Akibat noise": 98,
+   "Kesalahan model": 4,
+   "Detik latih": 0.7166
+  },
+  {
+   "Model": "B: Extra Trees, FS-18",
+   "Akurasi": 0.8232,
+   "Presisi macro": 0.8128,
+   "Recall macro": 0.8056,
+   "Macro F1": 0.8003,
+   "Recall Low": 0.9159,
+   "Recall Medium": 0.5409,
+   "Recall High": 0.96,
+   "ROC-AUC macro": 0.8862,
+   "AP macro": 0.7794,
+   "Total salah": 99,
+   "Akibat noise": 98,
+   "Kesalahan model": 1,
+   "Detik latih": 0.8721
+  },
+  {
+   "Model": "KNN, FS-SEL + threshold High 0.44",
+   "Akurasi": 0.8054,
+   "Presisi macro": 0.7934,
+   "Recall macro": 0.7853,
+   "Macro F1": 0.7766,
+   "Recall Low": 0.9115,
+   "Recall Medium": 0.4843,
+   "Recall High": 0.96,
+   "ROC-AUC macro": 0.8808,
+   "AP macro": 0.7512,
+   "Total salah": 109,
+   "Akibat noise": 97,
+   "Kesalahan model": 12,
+   "Detik latih": 0.0029
+  },
+  {
+   "Model": "Extra Trees, FS-18 + threshold High 0.30",
+   "Akurasi": 0.8107,
+   "Presisi macro": 0.7988,
+   "Recall macro": 0.7909,
+   "Macro F1": 0.7829,
+   "Recall Low": 0.9159,
+   "Recall Medium": 0.4969,
+   "Recall High": 0.96,
+   "ROC-AUC macro": 0.8862,
+   "AP macro": 0.7794,
+   "Total salah": 106,
+   "Akibat noise": 98,
+   "Kesalahan model": 8,
+   "Detik latih": 0.8776
+  }
+ ],
+ "ringkasan": {
+  "peningkatan_B_vs_A": 0.01069207059961482,
+  "melebihi_1std": false,
+  "p_terkoreksi_B_vs_A": 0.040000313732821424,
+  "unggul_pada_dari_15": 14,
+  "std_A": 0.013063911793113833,
+  "std_B": 0.011986900261112682,
+  "kandidat": "KNN, FS-SEL",
+  "model_skor_tertinggi": "Extra Trees, FS-18"
+ }
+}

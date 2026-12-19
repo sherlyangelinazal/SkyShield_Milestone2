@@ -1,0 +1,7 @@
+Model,Set fitur,Kombinasi,Parameter terbaik,Macro F1 5-fold,std,Detik
+Gradient Boosting,FS-18,8,"{'learning_rate': 0.05, 'max_depth': 2, 'n_estimators': 100, 'subsample': 0.8}",0.7883,0.015,38.0935
+Gradient Boosting,FS-SEL,8,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100, 'subsample': 0.8}",0.7911,0.0187,8.4292
+HistGradientBoosting,FS-18,32,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_iter': 100, 'max_leaf_nodes': 8, 'min_samples_leaf': 50}",0.7865,0.0139,31.4155
+HistGradientBoosting,FS-SEL,32,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_iter': 100, 'max_leaf_nodes': 8, 'min_samples_leaf': 50}",0.7886,0.0184,18.9653
+Extra Trees,FS-18,9,"{'max_features': 1.0, 'min_samples_leaf': 5}",0.7935,0.0142,13.659
+Extra Trees,FS-SEL,9,"{'max_features': 1.0, 'min_samples_leaf': 10}",0.7946,0.0169,6.629

@@ -1,0 +1,5 @@
+Model,Macro F1 Milestone 2,Macro F1 reproduksi,std
+"KNN k=9, FS-18 (UTS)",0.7383,0.7383,0.0141
+"KNN, FS-SEL",0.7826,0.7826,0.0131
+"Random Forest, FS-18",0.7923,0.7923,0.0115
+"SVM (RBF), FS-SEL",0.7899,0.7899,0.0129

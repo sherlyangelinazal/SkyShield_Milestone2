@@ -1,0 +1,5 @@
+Split x ulangan,Jumlah pembagian,Macro F1 (seed 42),std antar-pembagian,std rata-rata antar-5-seed,Detik (5 seed)
+5 x 1,5,0.7825,0.016,0.0032,0.2195
+5 x 3,15,0.7826,0.0131,0.0015,0.4492
+5 x 5,25,0.7813,0.0121,0.0008,0.6578
+10 x 3,30,0.7825,0.0232,0.0014,0.7201
